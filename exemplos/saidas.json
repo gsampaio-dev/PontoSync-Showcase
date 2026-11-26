@@ -1,0 +1,76 @@
+[
+  {
+    "caso": "saldo-positivo",
+    "originais": [
+      "08:00:00",
+      "17:00:00"
+    ],
+    "originaisCongelados": true,
+    "tiposEfetivos": [
+      "RAW",
+      "RAW"
+    ],
+    "pares": 1,
+    "semPar": 0,
+    "segundosPlanejados": 28800,
+    "segundosObservados": 32400,
+    "saldoCivilConhecido": 3600,
+    "cobertura": "FULLY_PAIRED"
+  },
+  {
+    "caso": "intervalo-e-pendencia",
+    "originais": [
+      "08:00:00",
+      "12:00:00",
+      "13:00:00"
+    ],
+    "originaisCongelados": true,
+    "tiposEfetivos": [
+      "RAW",
+      "RAW",
+      "RAW"
+    ],
+    "pares": 1,
+    "semPar": 1,
+    "segundosPlanejados": 28800,
+    "segundosObservados": 14400,
+    "saldoCivilConhecido": -14400,
+    "cobertura": "PARTIALLY_PAIRED"
+  },
+  {
+    "caso": "virada-do-mes",
+    "originais": [
+      "22:00:00",
+      "05:00:00"
+    ],
+    "originaisCongelados": true,
+    "tiposEfetivos": [
+      "RAW",
+      "RAW"
+    ],
+    "pares": 1,
+    "semPar": 0,
+    "segundosPlanejados": 25200,
+    "segundosObservados": 25200,
+    "saldoCivilConhecido": 0,
+    "cobertura": "FULLY_PAIRED"
+  },
+  {
+    "caso": "ajuste-justificado",
+    "originais": [
+      "07:00:00",
+      "08:00:00"
+    ],
+    "originaisCongelados": true,
+    "tiposEfetivos": [
+      "RAW",
+      "INCLUSION"
+    ],
+    "pares": 1,
+    "semPar": 0,
+    "segundosPlanejados": 28800,
+    "segundosObservados": 28800,
+    "saldoCivilConhecido": 0,
+    "cobertura": "FULLY_PAIRED"
+  }
+]

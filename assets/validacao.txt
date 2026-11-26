@@ -1,0 +1,39 @@
+check inicial
+All matched files use Prettier code style!
+Error: Test timed out in 5000ms.
+ Test Files  1 failed | 48 passed (49)
+      Tests  1 failed | 1153 passed (1154)
+   Duration  21.21s (import 37%, tests 35%, transform 26%, worker 2%)
+
+caso de corpus isolado
+ Test Files  1 passed (1)
+      Tests  1 passed | 44 skipped (45)
+   Duration  4.83s (tests 73%, transform 22%, import 4%)
+
+suíte principal repetida
+ Test Files  49 passed (49)
+      Tests  1154 passed (1154)
+   Duration  17.00s (import 39%, tests 35%, transform 25%, worker 2%)
+
+PostgreSQL padrão 1
+Error: Test timed out in 5000ms.
+ Test Files  1 failed | 6 passed (7)
+      Tests  1 failed | 274 passed (275)
+   Duration  75.34s (tests 93%, transform 5%, import 2%)
+
+runner isolado
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Duration  3.64s (tests 58%, transform 33%, import 9%)
+
+PostgreSQL padrão 2
+error: duplicate key value violates unique constraint "pg_authid_rolname_index"
+ Test Files  1 failed | 6 passed (7)
+      Tests  225 passed | 50 skipped (275)
+   Duration  65.54s (tests 95%, transform 3%, import 2%)
+
+PostgreSQL por arquivo em sequência
+ Test Files  7 passed (7)
+      Tests  275 passed (275)
+   Duration  119.46s (tests 94%, import 3%, transform 2%)
+

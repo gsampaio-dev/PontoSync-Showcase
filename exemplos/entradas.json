@@ -1,0 +1,69 @@
+[
+  {
+    "caso": "saldo-positivo",
+    "data": "2032-03-09",
+    "noturna": false,
+    "batidas": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "caso": "intervalo-e-pendencia",
+    "data": "2032-03-09",
+    "noturna": false,
+    "batidas": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ]
+    ]
+  },
+  {
+    "caso": "virada-do-mes",
+    "data": "2032-03-31",
+    "diaSeguinte": "2032-04-01",
+    "noturna": true,
+    "batidas": [
+      [
+        0,
+        22
+      ],
+      [
+        1,
+        5
+      ]
+    ]
+  },
+  {
+    "caso": "ajuste-justificado",
+    "data": "2032-03-09",
+    "noturna": false,
+    "batidas": [
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "desconsiderar": 0,
+    "incluirHora": 16
+  }
+]
