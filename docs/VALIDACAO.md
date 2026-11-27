@@ -1,6 +1,6 @@
 # Validação técnica — 26/11/2026
 
-Resultados reportados pela auditoria local do checkout candidato `c2263c3`, que incluía prova adicional de provisionamento em PR Draft; referência integrada `26806af`. Não são uma nova execução desta apresentação.
+Resultados da validação local do checkout candidato `c2263c3`, que incluía prova adicional de provisionamento em PR Draft; referência integrada `26806af`. Não repeti a execução para preparar esta apresentação.
 
 Ambiente: Windows, PowerShell, Node 24.19.0, npm 11.17.0, TypeScript 6.0.3, Vitest 5.0.3, ESLint 10.12.0, Prettier 3.9.9, pg 8.23.1, PostgreSQL 16.16 descartável.
 
@@ -12,7 +12,7 @@ Ambiente: Windows, PowerShell, Node 24.19.0, npm 11.17.0, TypeScript 6.0.3, Vite
 | PostgreSQL padrão, segunda rodada | 225 | 50 não executados após falha de preparação |
 | PostgreSQL sem paralelismo entre arquivos | 275 | 0 |
 
-O timeout da suíte principal e o timeout do runner SQL passaram em execuções isoladas. A segunda rodada SQL padrão apresentou colisão na criação de role compartilhada, compatível com disputa de fixtures; não foi demonstrado efeito operacional. O comando `npm run test:postgres -- --no-file-parallelism` alterou apenas o agendamento entre arquivos, sem aumentar timeouts. Os casos com múltiplas conexões continuaram exercitando o banco real.
+O timeout da suíte principal e o timeout do runner SQL passaram em execuções isoladas. A segunda rodada SQL padrão apresentou colisão na criação de role compartilhada, compatível com disputa de fixtures; não identifiquei efeito operacional comprovado. O comando `npm run test:postgres -- --no-file-parallelism` alterou apenas o agendamento entre arquivos, sem aumentar timeouts. Os casos com múltiplas conexões continuaram exercitando o banco real.
 
 O relatório da auditoria registra, separadamente, o CI histórico da main integrada: 1.147 testes principais e 222 PostgreSQL. Não somar reexecuções ou testes isolados à dimensão das suítes. Não há script de build de distribuição; `git diff --check` passou.
 
