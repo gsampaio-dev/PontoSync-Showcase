@@ -4,7 +4,7 @@
 
 **Motor de processamento de registros de ponto e jornadas, com rastreabilidade dos fatos e tratamento explícito de inconsistências.**
 
-Projeto em desenvolvimento, direcionado a rotinas de departamento pessoal e escritórios contábeis. O foco atual é a fundação do domínio e a persistência factual — não uma aplicação de folha de pagamento pronta para uso.
+Desenvolvo este projeto para rotinas de departamento pessoal e escritórios contábeis. Meu foco atual é a fundação do domínio e a persistência factual — não uma aplicação de folha de pagamento pronta para uso.
 
 `TypeScript` · `Node.js` · `PostgreSQL` · `Vitest` · `GitHub Actions`
 
@@ -25,7 +25,7 @@ Com uma jornada planejada das 08h às 16h e marcações sintéticas às 08h, 12h
 | Jornada das 22h às 05h, atravessando o mês | 7h observadas; saldo zero |
 | Ajuste justificado de marcações | Registros originais preservados; par efetivo de 8h |
 
-Os quatro exemplos foram executados duas vezes com resultados idênticos pelo agente responsável pela auditoria. Consulte as [entradas](exemplos/entradas.json), [saídas](exemplos/saidas.json) e [explicação dos cenários](docs/DEMONSTRACAO.md). O motor permanece em repositório privado; este showcase não contém um executável público.
+Na validação local, os quatro exemplos produziram resultados idênticos em duas execuções. Consulte as [entradas](exemplos/entradas.json), [saídas](exemplos/saidas.json) e [explicação dos cenários](docs/DEMONSTRACAO.md). O motor permanece em repositório privado; este showcase não contém um executável público.
 
 ## Arquitetura
 
@@ -55,7 +55,7 @@ O monorepo separa domínio puro em TypeScript e adaptadores internos de persist�
 | Persistência | Leitura e escrita factual internas, formato versionado, integridade por SHA-256 e transações |
 | Isolamento | RLS, privilégios e contexto de tenant exercitados em testes de integração |
 
-A existência de mecanismos de isolamento não equivale à autenticação produtiva ou certificação de segurança. A classificação legal completa, o fechamento operacional e o produto web não estão demonstrados aqui.
+Implementei mecanismos de isolamento, mas ainda não homologuei a autenticação em produção nem certifiquei a segurança. A classificação legal completa, o fechamento operacional e o produto web ainda não fazem parte da demonstração.
 
 ## Validação técnica
 
@@ -86,4 +86,4 @@ TypeScript estrito, Node.js, npm workspaces, PostgreSQL 16, pg, Vitest, ESLint, 
 
 ---
 
-**Sobre este repositório:** apresentação técnica do PontoSync, com documentação de alto nível e dados exclusivamente sintéticos. O código original, os dados empresariais e a infraestrutura interna permanecem privados. Não representa um sistema homologado, disponibilizado em produção ou certificado para cálculos trabalhistas.
+**Sobre este repositório:** compartilho a documentação técnica do PontoSync e exemplos exclusivamente sintéticos. Mantenho o código original, os dados empresariais e a infraestrutura interna privados. Ainda não homologuei o sistema para produção nem o certifiquei para cálculos trabalhistas.
